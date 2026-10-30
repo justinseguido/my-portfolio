@@ -355,6 +355,24 @@
     .sys-top i { font-style: normal; color: var(--text-dim); }
     .sys-steps strong { font-family: var(--serif); font-weight: 400; font-size: 28px; line-height: 1; }
     .sys-steps span { font-size: 14px; color: var(--text-mid); }
+    /* Scroll storyline: one example lead travels through the five steps */
+    .sys-rail { display: none; }
+    .sys-ev { display: block; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); font-style: normal; font-size: 13px; line-height: 1.4; color: var(--text-2); }
+    .sys-ev time { display: block; margin-bottom: 4px; font-size: 12px; font-weight: 600; color: var(--green); font-variant-numeric: tabular-nums; }
+    .sys-live .sys-steps li { opacity: .42; transition: opacity .45s var(--ease), border-color .45s, background .45s, transform .3s var(--ease); }
+    .sys-live .sys-steps li.on { opacity: 1; border-color: var(--accent-line); background: var(--surface-2); }
+    .sys-live .sys-ev { opacity: 0; transform: translateY(8px); transition: opacity .45s var(--ease), transform .45s var(--ease); }
+    .sys-live li.on .sys-ev { opacity: 1; transform: none; }
+    .sys-pinned { height: 260vh; }
+    .sys-pinned .system { position: sticky; top: 96px; }
+    .sys-pinned .sys-rail { display: block; position: relative; height: 64px; margin: 0 0 18px; --p: 0; }
+    .sys-rail-label { position: absolute; left: 0; top: 0; font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--text-dim); }
+    .sys-track { position: absolute; left: 0; right: 0; bottom: 4px; height: 2px; border-radius: 2px; background: var(--line-2); overflow: hidden; }
+    .sys-fill { height: 100%; width: calc(var(--p) * 100%); background: var(--accent); }
+    .sys-lead { position: absolute; bottom: 14px; left: calc(var(--p) * (100% - 230px)); width: 230px; display: flex; align-items: center; gap: 10px; padding: 6px 12px 6px 6px; border-radius: 999px; background: var(--surface-3); border: 1px solid var(--accent-line); white-space: nowrap; }
+    .sys-lead b { font-size: 13px; font-weight: 600; }
+    .sys-lead small { font-size: 12px; color: var(--text-mid); overflow: hidden; text-overflow: ellipsis; }
+    .sys-avatar { flex: none; width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; background: var(--accent); color: var(--accent-ink); }
 
     /* ROI */
     .roi { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr); gap: 56px; align-items: center; }
@@ -735,18 +753,23 @@
   </section>
 
   <!-- SYSTEM -->
-  <section class="wrap section" aria-labelledby="sysTitle">
+  <section class="wrap section sys-scroll" id="system" aria-labelledby="sysTitle">
     <div class="system reveal">
       <div class="section-head">
         <h2 id="sysTitle">Not five disconnected tools. <em>One system.</em></h2>
         <p class="lede">Every build follows the lead from first click to repeat visit &mdash; inside one GoHighLevel account you own.</p>
       </div>
+      <div class="sys-rail" aria-hidden="true">
+        <span class="sys-rail-label">Example lead &middot; dental practice</span>
+        <div class="sys-track"><div class="sys-fill"></div></div>
+        <div class="sys-lead"><span class="sys-avatar">S</span><b>Sarah M.</b><small id="sysLeadNote">Invisalign enquiry</small></div>
+      </div>
       <ol class="sys-steps">
-        <li><div class="sys-top">01<i aria-hidden="true">&#8594;</i></div><strong>Capture</strong><span>Sites, funnels and forms that turn ad clicks into contacts.</span></li>
-        <li><div class="sys-top">02<i aria-hidden="true">&#8594;</i></div><strong>Respond</strong><span>Speed-to-lead SMS, email and WhatsApp within a minute.</span></li>
-        <li><div class="sys-top">03<i aria-hidden="true">&#8594;</i></div><strong>Qualify</strong><span>Pipelines, scoring and round-robin lead routing.</span></li>
-        <li><div class="sys-top">04<i aria-hidden="true">&#8594;</i></div><strong>Book</strong><span>Calendars, reminders and no-show recovery.</span></li>
-        <li><div class="sys-top">05</div><strong>Repeat</strong><span>Review requests, reactivation and nurture campaigns.</span></li>
+        <li data-note="Invisalign enquiry"><div class="sys-top">01<i aria-hidden="true">&#8594;</i></div><strong>Capture</strong><span>Sites, funnels and forms that turn ad clicks into contacts.</span><em class="sys-ev"><time>0:00</time>Fills in the Invisalign form from a Facebook ad</em></li>
+        <li data-note="Replied in 45 seconds"><div class="sys-top">02<i aria-hidden="true">&#8594;</i></div><strong>Respond</strong><span>Speed-to-lead SMS, email and WhatsApp within a minute.</span><em class="sys-ev"><time>+0:45</time>Gets a personal text and email with a booking link</em></li>
+        <li data-note="Tagged and routed"><div class="sys-top">03<i aria-hidden="true">&#8594;</i></div><strong>Qualify</strong><span>Pipelines, scoring and round-robin lead routing.</span><em class="sys-ev"><time>+0:46</time>Tagged as high intent and routed to the treatment coordinator</em></li>
+        <li data-note="Consult booked"><div class="sys-top">04<i aria-hidden="true">&#8594;</i></div><strong>Book</strong><span>Calendars, reminders and no-show recovery.</span><em class="sys-ev"><time>+6:10</time>Books a consult, then gets reminders 2 days and 2 hours before</em></li>
+        <li data-note="Review left"><div class="sys-top">05</div><strong>Repeat</strong><span>Review requests, reactivation and nurture campaigns.</span><em class="sys-ev"><time>Day 14</time>Asked for a review after treatment, and leaves 5 stars</em></li>
       </ol>
     </div>
   </section>
@@ -1024,6 +1047,57 @@
         var upto = Math.min(i, steps.length - 1);
         steps.forEach(function (s, idx) { s.classList.toggle('on', idx <= upto); });
       }, 1100);
+    })();
+
+    /* System section: scroll storyline. Desktop pins the panel and moves one lead
+       through the steps as you scroll; smaller screens light each step as it reaches
+       the middle of the screen. Reduced motion or no JS: everything stays visible. */
+    (function () {
+      var sec = document.getElementById('system');
+      if (!sec || reduceMotion || !('IntersectionObserver' in window)) return;
+      var panel = sec.querySelector('.system'), rail = sec.querySelector('.sys-rail');
+      var items = sec.querySelectorAll('.sys-steps li'), note = document.getElementById('sysLeadNote');
+      var mq = window.matchMedia('(min-width: 1081px)'), io = null, ticking = false, last = -1;
+      sec.classList.add('sys-live');
+
+      function setActive(n) {
+        if (n === last) return; last = n;
+        items.forEach(function (li, i) { li.classList.toggle('on', i <= n); });
+        if (note && items[n]) note.textContent = items[n].getAttribute('data-note');
+      }
+      function onScroll() {
+        ticking = false;
+        var r = sec.getBoundingClientRect(), span = r.height - window.innerHeight;
+        var p = span > 0 ? Math.min(Math.max(-r.top / span, 0), 1) : 1;
+        rail.style.setProperty('--p', p.toFixed(4));
+        setActive(Math.min(items.length - 1, Math.floor(p * items.length * 0.999 + 0.0001)));
+      }
+      function requestTick() { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }
+
+      var mode = '';
+      function setup() {
+        // Pin only on wide screens tall enough to show the whole panel (+ rail and nav)
+        var pin = mq.matches && window.innerHeight >= panel.offsetHeight + (sec.classList.contains('sys-pinned') ? 120 : 200);
+        var next = pin ? 'pin' : 'io';
+        if (next === mode) { if (pin) onScroll(); return; }   // ignore mobile URL bar resizes
+        mode = next;
+        window.removeEventListener('scroll', requestTick);
+        if (io) { io.disconnect(); io = null; }
+        sec.classList.remove('sys-pinned'); last = -1;
+        if (pin) {
+          sec.classList.add('sys-pinned');
+          window.addEventListener('scroll', requestTick, { passive: true });
+          onScroll();
+        } else {
+          items.forEach(function (li) { li.classList.remove('on'); });
+          io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('on'); io.unobserve(e.target); } });
+          }, { rootMargin: '-40% 0px -40% 0px' });
+          items.forEach(function (li) { io.observe(li); });
+        }
+      }
+      setup();
+      var rt; window.addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(setup, 200); });
     })();
 
     /* Stat count-up */
