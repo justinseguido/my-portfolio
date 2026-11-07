@@ -59,12 +59,10 @@
         "@type": "EducationalOccupationalCredential",
         "name": "HighLevel Certified Admin",
         "credentialCategory": "certification",
-        "recognizedBy": { "@type": "Organization", "name": "HighLevel" },
-        "url": "https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido"
+        "recognizedBy": { "@type": "Organization", "name": "HighLevel" }
       },
       "sameAs": [
         "https://www.linkedin.com/in/justine-seguido-1ba3b4132",
-        "https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido",
         "https://www.upwork.com/freelancers/~013fa6155231d76659"
       ],
       "knowsAbout": [
@@ -148,20 +146,6 @@
       }
     ]
   }
-  </script>
-
-  <!-- ===== SITE CONFIG =====
-       Single source of truth for the HighLevel Certified Admin Directory profile.
-       Flip SHOW_DIRECTORY_LINK to false to hide every directory link on the site at once. -->
-  <script>
-    window.SITE_CONFIG = {
-      DIRECTORY_URL: 'https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido',
-      SHOW_DIRECTORY_LINK: true
-    };
-    // Runs before paint so hidden links never flash on screen.
-    if (!window.SITE_CONFIG.SHOW_DIRECTORY_LINK) {
-      document.documentElement.className += ' directory-off';
-    }
   </script>
 
   <link rel="preload" as="image" href="images/portrait.webp" type="image/webp">
@@ -497,9 +481,6 @@
     .js .reveal.in { opacity: 1; transform: none; }
     .js .reveal.d1 { transition-delay: .08s; } .js .reveal.d2 { transition-delay: .16s; } .js .reveal.d3 { transition-delay: .24s; }
 
-    /* Directory toggle */
-    .directory-off [data-directory] { display: none !important; }
-
     /* RESPONSIVE */
     @media (max-width: 1080px) {
       .hero-grid, .roi, .about, .two-col, .cta-grid, .featured { grid-template-columns: minmax(0, 1fr); }
@@ -625,9 +606,9 @@
           <a href="#contact" class="btn btn-accent" data-track="hero_cta_primary">Book a free 30-min call</a>
           <a href="#work" class="link-u" data-track="hero_cta_work">See the live builds &#8595;</a>
         </div>
-        <div class="stars-line" data-directory>
+        <div class="stars-line">
           <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <span>5.0 on the <a class="link-u" data-directory-link href="https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido" target="_blank" rel="noopener noreferrer">HighLevel Certified Admin Directory<span class="sr-only"> (opens in new tab)</span></a></span>
+          <span>5.0 from <a class="link-u" href="#reviews">client reviews</a></span>
         </div>
       </div>
 
@@ -836,8 +817,7 @@
         <b>5.0</b>
         <div>
           <span class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
-          <p>Verified on the HighLevel directory and Upwork</p>
-          <a class="link-u" data-directory data-directory-link href="https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido" target="_blank" rel="noopener noreferrer" data-track="reviews_directory">Read them on the directory &#8599;<span class="sr-only"> (opens in new tab)</span></a>
+          <p>From client reviews on HighLevel and Upwork</p>
         </div>
       </div>
     </div>
@@ -902,7 +882,6 @@
           <img src="images/highlevel-meta-ads-badge.png" alt="Meta Ads badge" title="Meta Ads" width="44" height="46" loading="lazy">
           <img src="images/highlevel-calendar-badge.png" alt="Calendar badge" title="Calendar" width="44" height="46" loading="lazy">
           <img src="images/highlevel-course-creator-badge.png" alt="Course Creator badge" title="Course Creator" width="44" height="46" loading="lazy">
-          <a data-directory data-directory-link href="https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido" target="_blank" rel="noopener noreferrer">Verify &#8599;<span class="sr-only"> on the HighLevel directory (opens in new tab)</span></a>
         </div>
       </div>
     </div>
@@ -965,7 +944,6 @@
   <footer class="wrap footer">
     <span>&copy; 2026 Justine Seguido &middot; HighLevel Certified Admin &middot; Dental, MedSpa &amp; Automotive Specialist</span>
     <nav aria-label="Footer">
-      <a data-directory data-directory-link href="https://directory.gohighlevel.com/philippines/san-miguel/certified-admins/justine-seguido" target="_blank" rel="noopener noreferrer">HighLevel Directory<span class="sr-only"> (opens in new tab)</span></a>
       <a href="https://www.linkedin.com/in/justine-seguido-1ba3b4132" target="_blank" rel="me noopener noreferrer">LinkedIn<span class="sr-only"> (opens in new tab)</span></a>
       <a href="mailto:jbseguido@gmail.com">Email</a>
       <a href="privacy-policy.html">Privacy Policy</a>
@@ -979,27 +957,6 @@
   </div>
 
   <script>
-    /* ===== DIRECTORY LINKS =====
-       Points every [data-directory-link] at SITE_CONFIG.DIRECTORY_URL, and strips
-       every [data-directory] block when SHOW_DIRECTORY_LINK is false. The hrefs are
-       also in the markup so the links still work and stay crawlable without JS. */
-    (function () {
-      var cfg = window.SITE_CONFIG || {};
-      var blocks = document.querySelectorAll('[data-directory]');
-      if (!cfg.SHOW_DIRECTORY_LINK) {
-        for (var b = 0; b < blocks.length; b++) {
-          blocks[b].parentNode.removeChild(blocks[b]);
-        }
-        return;
-      }
-      var links = document.querySelectorAll('[data-directory-link]');
-      for (var i = 0; i < links.length; i++) {
-        links[i].setAttribute('href', cfg.DIRECTORY_URL);
-        links[i].setAttribute('target', '_blank');
-        links[i].setAttribute('rel', 'noopener noreferrer');
-      }
-    })();
-
     /* Availability month */
     (function () {
       var months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
