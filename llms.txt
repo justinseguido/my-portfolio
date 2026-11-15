@@ -41,6 +41,7 @@
 
 ## Guides
 
+- [Why dental practices lose new patient enquiries](https://www.justineseguido.com/blog/dental-practice-lost-enquiries-gohighlevel.html)
 - [WhatsApp automation for dental clinics in GoHighLevel](https://www.justineseguido.com/blog/gohighlevel-whatsapp-dental-clinics.html)
 - [How to automate med spa bookings with GoHighLevel](https://www.justineseguido.com/blog/automate-medspa-bookings-ghl.html)
 - [Why hire a GHL developer](https://www.justineseguido.com/blog/why-hire-ghl-developer.html)

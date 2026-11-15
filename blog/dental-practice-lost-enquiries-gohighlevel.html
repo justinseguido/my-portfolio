@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Most dental practices already have reminders. The new patient enquiries that slip away happen before the booking. Five places they leak and how to fix each in GoHighLevel.">
+  <meta name="author" content="Justine Seguido">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0A0A0F">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Why Dental Practices Lose New Patient Enquiries (and How to Fix It in GoHighLevel)">
+  <meta property="og:description" content="Most dental practices already have reminders. The new patient enquiries that slip away happen before the booking. Five places they leak and how to fix each in GoHighLevel.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.justineseguido.com/blog/dental-practice-lost-enquiries-gohighlevel.html">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:site_name" content="Justine Seguido, GoHighLevel Developer">
+  <meta property="og:image" content="https://www.justineseguido.com/images/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="canonical" href="https://www.justineseguido.com/blog/dental-practice-lost-enquiries-gohighlevel.html">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Why Dental Practices Lose New Patient Enquiries (and How to Fix It in GoHighLevel)">
+  <meta name="twitter:description" content="Most dental practices already have reminders. The new patient enquiries that slip away happen before the booking. Five places they leak and how to fix each in GoHighLevel.">
+  <meta name="twitter:image" content="https://www.justineseguido.com/images/og-card.png">
+
+  <title>Why Dental Practices Lose New Patient Enquiries | GoHighLevel Fixes</title>
+
+  <!-- Structured Data: Article -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Why Dental Practices Lose New Patient Enquiries (and How to Fix It in GoHighLevel)",
+  "description": "Most dental practices already have reminders. The new patient enquiries that slip away happen before the booking. Five places they leak and how to fix each in GoHighLevel.",
+  "author": {
+    "@type": "Person",
+    "name": "Justine Seguido",
+    "url": "https://www.justineseguido.com/"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Justine Seguido"
+  },
+  "datePublished": "2026-11-15",
+  "dateModified": "2026-11-15",
+  "url": "https://www.justineseguido.com/blog/dental-practice-lost-enquiries-gohighlevel.html",
+  "image": "https://www.justineseguido.com/images/og-card.png",
+  "keywords": [
+    "dental practice new patient enquiries",
+    "GoHighLevel for dentists",
+    "dental missed call text back",
+    "dental lead follow up",
+    "GHL dental"
+  ],
+  "articleSection": "Dental Clinics",
+  "wordCount": 1250
+}
+  </script>
+
+  <!-- Structured Data: FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Doesn't my practice software already handle this?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Usually only once the patient is booked. Practice software like Dentally or SOE is good at reminders and recalls for patients on the books. The enquiries in this article happen before there's a booking, so they sit outside it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do I have to replace my practice software to use GoHighLevel?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. GoHighLevel sits alongside it and handles the enquiry side. If your software has an API or webhooks, the two can talk. For a London clinic I connected Dentally to the CRM with Make.com, so attended, cancelled and no-show appointments update automatically."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I text someone who called and didn't get through?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Replying to someone who just tried to call you is answering their enquiry, which is how most practices treat a missed call text back. Marketing messages later on are different and need consent you can prove under UK GDPR and PECR. If you're unsure, check with whoever handles compliance at your practice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does a setup like this take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Missed call text back and an after hours reply can be live in a few days. A full enquiry pipeline with treatment follow-ups and a connection to your practice software takes longer, mostly because of the software connection and message approvals."
+      }
+    }
+  ]
+}
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" as="style">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #0A0A0F;
+      --bg-warm: #0E0E15;
+      --surface: rgba(255,255,255,0.035);
+      --surface-solid: #14141C;
+      --text: #ECEBF0;
+      --text-mid: #A2A2AF;
+      --text-muted: #6D6D7A;
+      --accent: #EE5D3C;
+      --accent-light: rgba(238,93,60,0.12);
+      --accent-glow: rgba(238,93,60,0.22);
+      --border: rgba(255,255,255,0.09);
+      --border-strong: rgba(255,255,255,0.17);
+      --glass: rgba(16,16,24,0.6);
+      --glass-border: rgba(255,255,255,0.1);
+      --serif: 'DM Serif Display', Georgia, serif;
+      --sans: 'Inter', system-ui, sans-serif;
+      --radius: 16px;
+      --radius-sm: 10px;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    ::selection { background: #EE5D3C; color: #0A0A0F; }
+
+    body {
+      font-family: var(--sans);
+      background: radial-gradient(1100px circle at 15% -8%, rgba(238,93,60,0.10), transparent 55%), var(--bg);
+      background-attachment: fixed;
+      color: var(--text);
+      line-height: 1.6;
+      font-weight: 400;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* ===== NAV ===== */
+    #navbar {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      padding: 1.5rem 3rem;
+      display: flex; justify-content: space-between; align-items: center;
+      transition: all 0.4s ease;
+    }
+
+    #navbar.scrolled {
+      padding: 1rem 3rem;
+      background: rgba(10,10,15,0.72);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-logo {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      font-style: italic;
+      letter-spacing: -0.02em;
+    }
+
+    .nav-links { display: flex; gap: 2.5rem; align-items: center; }
+
+    .nav-links a {
+      font-size: 0.8rem; font-weight: 500;
+      color: var(--text-mid);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      position: relative;
+      transition: color 0.3s;
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute; bottom: -4px; left: 0;
+      width: 0; height: 1.5px;
+      background: var(--accent);
+      transition: width 0.3s ease;
+    }
+
+    .nav-links a:hover { color: var(--text); }
+    .nav-links a:hover::after { width: 100%; }
+
+    .nav-cta {
+      font-size: 0.8rem !important; font-weight: 500 !important;
+      background: var(--text); color: var(--bg) !important;
+      padding: 0.6rem 1.4rem; border-radius: 100px;
+      transition: background 0.3s, transform 0.2s !important;
+    }
+
+    .nav-cta::after { display: none !important; }
+    .nav-cta:hover { background: var(--accent); transform: translateY(-1px); }
+
+    .skip-link {
+      position: absolute; top: -100%; left: 1rem;
+      background: var(--text); color: var(--bg);
+      padding: 0.6rem 1.2rem; border-radius: 0 0 8px 8px;
+      font-size: 0.85rem; font-weight: 500; z-index: 200;
+      transition: top 0.2s;
+    }
+    .skip-link:focus { top: 0; }
+
+    :focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 3px;
+    }
+
+    .sr-only {
+      position: absolute; width: 1px; height: 1px;
+      padding: 0; margin: -1px; overflow: hidden;
+      clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+    }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; background: none; border: none; padding: 4px;
+    }
+
+    .hamburger span { width: 24px; height: 2px; background: var(--text); transition: 0.3s; display: block; }
+
+    .hamburger.active span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    .section-label {
+      display: inline-flex; align-items: center; gap: 0.6rem;
+      font-size: 0.7rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.18em;
+      color: var(--text-muted); margin-bottom: 1.5rem;
+    }
+
+    .section-label::before {
+      content: ''; width: 24px; height: 1px; background: var(--accent);
+    }
+
+    /* ===== BLOG HERO ===== */
+    .blog-hero {
+      padding: 9rem 3rem 4rem;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .blog-breadcrumb {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      font-size: 0.75rem; font-weight: 500;
+      color: var(--text-muted); margin-bottom: 2rem;
+    }
+
+    .blog-breadcrumb a { transition: color 0.3s; }
+    .blog-breadcrumb a:hover { color: var(--accent); }
+    .blog-breadcrumb .sep { color: var(--border-strong); }
+
+    .blog-category {
+      display: inline-block;
+      font-size: 0.65rem; font-weight: 600;
+      text-transform: uppercase; letter-spacing: 0.1em;
+      padding: 0.35rem 0.75rem; border-radius: 100px;
+      background: var(--accent-light); color: var(--accent);
+      margin-bottom: 1.25rem;
+    }
+
+    .blog-hero h1 {
+      font-family: var(--serif);
+      font-size: clamp(2rem, 4.5vw, 3rem);
+      line-height: 1.1; font-weight: 400;
+      margin-bottom: 1.25rem;
+    }
+
+    .blog-hero h1 em { font-style: italic; color: var(--accent); }
+
+    .blog-meta {
+      display: flex; align-items: center; gap: 1.5rem;
+      font-size: 0.78rem; color: var(--text-muted);
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-strong);
+    }
+
+    .blog-meta span { display: inline-flex; align-items: center; gap: 0.4rem; }
+
+    /* ===== BLOG CONTENT ===== */
+    .blog-content {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 3rem;
+    }
+
+    .blog-content h2 {
+      font-family: var(--serif);
+      font-size: 1.6rem;
+      font-weight: 400;
+      line-height: 1.2;
+      margin-top: 3rem;
+      margin-bottom: 1rem;
+      color: var(--text);
+    }
+
+    .blog-content h2 em { font-style: italic; color: var(--accent); }
+
+    .blog-content h3 {
+      font-family: var(--sans);
+      font-size: 1.05rem;
+      font-weight: 600;
+      margin-top: 2rem;
+      margin-bottom: 0.75rem;
+      color: var(--text);
+    }
+
+    .blog-content p {
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--text-mid);
+      margin-bottom: 1.5rem;
+    }
+
+    .blog-content a {
+      color: var(--accent);
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      transition: opacity 0.3s;
+    }
+
+    .blog-content a:hover { opacity: 0.75; }
+
+    .blog-content ul,
+    .blog-content ol {
+      margin: 0 0 1.5rem 1.5rem;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--text-mid);
+    }
+
+    .blog-content ul li,
+    .blog-content ol li {
+      margin-bottom: 0.5rem;
+      padding-left: 0.25rem;
+    }
+
+    .blog-content ul li::marker {
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    .blog-content ol li::marker {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .blog-content blockquote {
+      border-left: 3px solid var(--accent);
+      padding: 1rem 1.5rem;
+      margin: 1.5rem 0;
+      background: var(--accent-light);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+      font-size: 0.95rem;
+      line-height: 1.8;
+      color: var(--text-mid);
+    }
+
+    .blog-content blockquote p { margin-bottom: 0; }
+
+    .blog-content strong { color: var(--text); font-weight: 600; }
+
+    .blog-content .step-card {
+      background: var(--surface);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius);
+      padding: 1.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .blog-content .step-card h3 {
+      margin-top: 0;
+      display: flex; align-items: center; gap: 0.75rem;
+    }
+
+    .blog-content .step-card .step-num {
+      font-family: var(--serif);
+      font-size: 1.4rem;
+      color: var(--accent);
+      opacity: 0.5;
+      line-height: 1;
+    }
+
+    .blog-content .step-card p:last-child { margin-bottom: 0; }
+
+    .blog-content .inline-cta {
+      display: inline-flex; align-items: center; gap: 0.5rem;
+      background: var(--text); color: var(--bg);
+      padding: 0.65rem 1.5rem; border-radius: 100px;
+      font-weight: 500; font-size: 0.85rem;
+      transition: background 0.3s, transform 0.2s;
+      text-decoration: none;
+      margin-top: 0.5rem;
+    }
+
+    .blog-content .inline-cta:hover {
+      background: var(--accent); transform: translateY(-2px);
+      opacity: 1;
+    }
+
+    /* ===== BLOG CTA SECTION ===== */
+    .blog-cta {
+      background: #101018;
+      color: var(--text);
+      padding: 5rem 3rem;
+      margin-top: 4rem;
+      text-align: center;
+    }
+
+    .blog-cta-inner {
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .blog-cta .section-label { color: rgba(244,241,235,0.4); }
+    .blog-cta .section-label::before { background: var(--accent); }
+
+    .blog-cta h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 400; line-height: 1.1;
+      margin-bottom: 1rem;
+    }
+
+    .blog-cta h2 em { font-style: italic; color: var(--accent); }
+
+    .blog-cta p {
+      font-size: 0.95rem;
+      color: rgba(244,241,235,0.65);
+      line-height: 1.7;
+      margin-bottom: 2rem;
+    }
+
+    .blog-cta-buttons {
+      display: flex; gap: 1rem;
+      justify-content: center; flex-wrap: wrap;
+    }
+
+    .cta-btn {
+      display: inline-flex; align-items: center; gap: 0.75rem;
+      background: var(--accent); color: var(--bg);
+      padding: 1rem 2.25rem; border-radius: 100px;
+      font-weight: 500; font-size: 0.95rem;
+      transition: transform 0.3s, box-shadow 0.3s, background 0.3s;
+      border: none; cursor: pointer; font-family: var(--sans);
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 15px 50px rgba(200,75,49,0.3);
+    }
+
+    .cta-btn .arrow { transition: transform 0.3s; }
+    .cta-btn:hover .arrow { transform: translateX(4px); }
+
+    .cta-btn-outline {
+      display: inline-flex; align-items: center; gap: 0.75rem;
+      background: transparent; color: rgba(244,241,235,0.8);
+      padding: 1rem 2.25rem; border-radius: 100px;
+      font-weight: 500; font-size: 0.95rem;
+      border: 1.5px solid rgba(244,241,235,0.25);
+      transition: transform 0.3s, border-color 0.3s, color 0.3s;
+      font-family: var(--sans);
+    }
+
+    .cta-btn-outline:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent); color: var(--accent);
+    }
+
+    .cta-btn-outline .arrow { transition: transform 0.3s; }
+    .cta-btn-outline:hover .arrow { transform: translateX(4px); }
+
+    /* ===== FAQ SECTION ===== */
+    .blog-faq {
+      padding: 5rem 3rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .blog-faq h2 {
+      font-family: var(--serif);
+      font-size: clamp(1.6rem, 3.5vw, 2.2rem);
+      font-weight: 400; line-height: 1.15;
+      margin-bottom: 2rem;
+    }
+
+    .blog-faq h2 em { font-style: italic; color: var(--accent); }
+
+    .faq-item {
+      border-bottom: 1px solid var(--border-strong);
+    }
+
+    .faq-question {
+      display: flex; justify-content: space-between; align-items: center;
+      width: 100%; padding: 1.25rem 0;
+      background: none; border: none; cursor: pointer;
+      font-family: var(--sans);
+      font-size: 0.95rem; font-weight: 600;
+      color: var(--text); text-align: left;
+      line-height: 1.5;
+      transition: color 0.3s;
+    }
+
+    .faq-question:hover { color: var(--accent); }
+
+    .faq-icon {
+      flex-shrink: 0;
+      width: 28px; height: 28px;
+      border-radius: 50%;
+      background: var(--accent-light);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem; color: var(--accent);
+      transition: transform 0.3s;
+      margin-left: 1rem;
+    }
+
+    .faq-item.open .faq-icon { transform: rotate(45deg); }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.16,1,0.3,1), padding 0.4s;
+    }
+
+    .faq-item.open .faq-answer {
+      max-height: 400px;
+      padding-bottom: 1.25rem;
+    }
+
+    .faq-answer p {
+      font-size: 0.9rem;
+      line-height: 1.8;
+      color: var(--text-mid);
+    }
+
+    /* ===== FOOTER ===== */
+    footer {
+      padding: 2.5rem 3rem; border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center;
+      font-size: 0.78rem; color: var(--text-muted); background: var(--bg-warm);
+    }
+
+    .footer-links { display: flex; gap: 1.5rem; }
+    .footer-links a { transition: color 0.25s; }
+    .footer-links a:hover { color: var(--accent); }
+
+    /* ===== REVEAL ===== */
+    .reveal {
+      opacity: 0; transform: translateY(40px);
+      transition: opacity 0.8s cubic-bezier(0.16,1,0.3,1), transform 0.8s cubic-bezier(0.16,1,0.3,1);
+    }
+
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-d1 { transition-delay: 0.1s; }
+    .reveal-d2 { transition-delay: 0.2s; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 768px) {
+      #navbar { padding: 1rem 1.5rem; }
+      .nav-links { display: none; }
+      .hamburger { display: flex; }
+      .nav-links.open {
+        display: flex; flex-direction: column;
+        position: absolute; top: 100%; left: 0; right: 0;
+        background: var(--bg); padding: 1.5rem;
+        border-bottom: 1px solid var(--border); gap: 1rem;
+      }
+      .nav-cta { align-self: flex-start; }
+
+      .blog-hero { padding: 7rem 1.5rem 3rem; }
+      .blog-meta { flex-wrap: wrap; gap: 1rem; }
+      .blog-content { padding: 0 1.5rem; }
+      .blog-cta { padding: 4rem 1.5rem; }
+      .blog-cta-buttons { flex-direction: column; align-items: center; }
+      .blog-faq { padding: 3rem 1.5rem; }
+
+      footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
+    }
+  </style>
+  <!-- Apollo website visitor tracking -->
+  <script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6ac5e3830b6e0800107c3c8a"})},document.head.appendChild(o)}initApollo();</script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <nav id="navbar" aria-label="Main navigation">
+    <a href="../index.html" class="nav-logo">Justine.</a>
+    <div class="nav-links" id="navLinks">
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#contact" class="nav-cta">Let's Talk</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main id="main-content">
+
+  <!-- BLOG HERO -->
+  <section class="blog-hero reveal">
+    <div class="blog-breadcrumb" aria-label="Breadcrumb">
+      <a href="../index.html">Home</a>
+      <span class="sep">/</span>
+      <a href="index.html">Blog</a>
+    </div>
+    <span class="blog-category">Dental Clinics</span>
+    <h1>Why Dental Practices Lose New Patient Enquiries (and How to Fix It in <em>GoHighLevel</em>)</h1>
+    <div class="blog-meta">
+      <span>Nov 15, 2026</span>
+      <span>&#183;</span>
+      <span>Dental Automation</span>
+      <span>&#183;</span>
+      <span>5 min read</span>
+    </div>
+  </section>
+
+  <!-- BLOG CONTENT -->
+  <article class="blog-content">
+
+    <h2>Your reminders are fine. The leak is <em>before the booking</em>.</h2>
+
+    <p>Most practices I talk to already have their software sending reminders and recalls. Dentally, SOE, Pearl: they all do that part well. So when someone says "we're covered", for booked patients they usually are.</p>
+
+    <p>The trouble is that practice software mostly starts working once a patient is on the books. A new patient enquiry that comes in at 8pm, a call that rings out while reception is busy, someone who asked about Invisalign and never booked: none of those are appointments yet. They sit in an inbox, a voicemail or a notepad, and some of them quietly book somewhere else.</p>
+
+    <p>Here are the five places I see new patient enquiries slip away, and how I'd fix each one in GoHighLevel without touching the system you already use for booked patients.</p>
+
+    <div class="step-card reveal">
+      <h3><span class="step-num">01</span> Enquiries that arrive after hours</h3>
+      <p>Website forms, Facebook lead ads and chat messages don't stop at 5:30. If the reply waits until the next morning, the patient has had a whole evening to keep searching, and they often fill in two or three forms on the same night.</p>
+      <p><strong>The fix:</strong> every form and lead source goes into one GoHighLevel pipeline, and a workflow replies straight away by text and email. Keep it simple: thanks for getting in touch, here's a link to book, and a note that the team will call during opening hours. The patient knows a real practice saw their message, and anyone ready to book can do it there and then.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3><span class="step-num">02</span> Calls that ring out while reception is busy</h3>
+      <p>Lunchtime, the 8:30am rush, one receptionist checking a patient in while the phone rings. Existing patients usually call back. New patients often don't, and few of them leave a voicemail. They just ring the next practice on the list.</p>
+      <p><strong>The fix:</strong> missed call text back. When a call to the practice number isn't answered, GoHighLevel sends a text within a minute: sorry we missed you, how can we help, or book here. The reply lands in the same inbox as everything else, so whoever is free can pick it up. I've built speed to lead with call routing and missed call text back before, and it's one of the quickest wins to switch on.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3><span class="step-num">03</span> Enquiries that don't book on the first call</h3>
+      <p>Someone enquires, gets one call back, says "I'll check my diary" and then nothing happens. Nobody is being careless. There's just no list of "people who enquired but haven't booked", so they're forgotten by the end of the week.</p>
+      <p><strong>The fix:</strong> a stale lead rule. If an enquiry hasn't moved to booked, the team gets an internal reminder, and the patient gets a friendly follow-up a few days later. On a London dental clinic build, the team gets an alert on day 2 and day 4 for any enquiry that hasn't booked, and the patient gets a re-engagement message on day 7. That one rule catches a lot of enquiries that would otherwise just disappear.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3><span class="step-num">04</span> Consultations that never turn into treatment</h3>
+      <p>Implants, Invisalign, composite bonding, whitening. These patients come in for a consultation, take the treatment plan home and go quiet. Some are thinking about cost, some are comparing, some simply got busy. Without a follow-up, the plan sits in a drawer.</p>
+      <p><strong>The fix:</strong> follow-ups by treatment, not one generic message. An implant patient worried about cost needs different wording from a whitening patient who wants it done before a wedding. For the London clinic I wrote 48 WhatsApp templates around the patient journey, with separate branches for each treatment, so every patient got messages that matched what they actually came in for.</p>
+    </div>
+
+    <div class="step-card reveal">
+      <h3><span class="step-num">05</span> Old enquiry lists nobody contacts again</h3>
+      <p>If you've run Facebook or Google ads, you probably have a spreadsheet or ad account full of people who enquired and never booked. That list cost money to build and usually just sits there.</p>
+      <p><strong>The fix:</strong> import the people who agreed to hear from you, tag them by the treatment they asked about, and send a short schedule of messages over the following months. For the London clinic, 3,682 leads were activated in 90 days this way. Consent matters here: in the UK you need proof each person agreed to marketing messages, so leave out anyone you can't show that for.</p>
+    </div>
+
+    <h2>A quick way to <em>check your own practice</em></h2>
+
+    <p>You don't need software to find out whether this is happening. Try these this week:</p>
+    <ul>
+      <li><strong>Fill in your own website form at 8pm.</strong> Note how long it takes for anyone to reply.</li>
+      <li><strong>Call the practice at 12:45 on a weekday.</strong> If nobody answers, does anything happen afterwards?</li>
+      <li><strong>Ask reception for every enquiry from last month that didn't book.</strong> If that list doesn't exist, that's the answer.</li>
+      <li><strong>Count the treatment plans from the last 3 months that never went ahead.</strong> Has anyone followed up on them?</li>
+    </ul>
+    <p>If the answers are "the next morning", "nothing", "we don't have that list" and "not really", the leaks are there. The good news is that none of them need a new practice system to fix.</p>
+
+    <h2>It works <em>alongside</em> your practice software</h2>
+
+    <p>GoHighLevel doesn't replace Dentally, SOE or whatever you book appointments in. It handles the part before the booking: the enquiry, the first reply, the follow-ups and the treatment plan chasing. Your practice software keeps doing reminders and recalls for booked patients.</p>
+
+    <p>If you want the two connected, that's possible too. For the London clinic I connected Dentally to the CRM with Make.com, so attended, cancelled and no-show appointments update automatically and the right follow-up starts on its own. The setup order is in my guide to <a href="gohighlevel-whatsapp-dental-clinics.html">WhatsApp automation for dental clinics in GoHighLevel</a>, and the full build is in the <a href="../projects/dr-ogo-eze-clinics.html">London dental clinic case study</a>.</p>
+
+    <h2>Want this for <em>your practice?</em></h2>
+
+    <p>I set up GoHighLevel for UK dental practices: instant replies to new enquiries, missed call text back, treatment follow-ups and old lead campaigns, working alongside your practice software. See what's included on the <a href="../services/gohighlevel-dental-clinics.html">GoHighLevel for dental practices</a> page, or book a free audit call and I'll look at where your enquiries are slipping.</p>
+
+    <a href="../index.html#contact" class="inline-cta">Book a Free GHL Audit <span class="arrow">&#8594;</span></a>
+
+  </article>
+
+  <!-- CTA SECTION -->
+  <section class="blog-cta">
+    <div class="blog-cta-inner reveal">
+      <div class="section-label">Work With Me</div>
+      <h2>Stop losing <em>new patients</em> before they book.</h2>
+      <p>Instant replies, missed call text back, treatment follow-ups and old lead campaigns, running in GoHighLevel next to the practice software you already use.</p>
+      <div class="blog-cta-buttons">
+        <a href="../index.html#contact" class="cta-btn">Start a Project <span class="arrow">&#8594;</span></a>
+        <a href="../services/gohighlevel-dental-clinics.html" class="cta-btn-outline">See the Dental Service <span class="arrow">&#8594;</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section class="blog-faq">
+    <h2 class="reveal">Frequently Asked <em>Questions</em></h2>
+
+    <div class="faq-item reveal">
+      <button class="faq-question" aria-expanded="false">
+        Doesn't my practice software already handle this?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Usually only once the patient is booked. Practice software like Dentally or SOE is good at reminders and recalls for patients on the books. The enquiries in this article happen before there's a booking, so they sit outside it.</p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal reveal-d1">
+      <button class="faq-question" aria-expanded="false">
+        Do I have to replace my practice software to use GoHighLevel?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>No. GoHighLevel sits alongside it and handles the enquiry side. If your software has an API or webhooks, the two can talk. For a London clinic I connected Dentally to the CRM with Make.com, so attended, cancelled and no-show appointments update automatically.</p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal reveal-d2">
+      <button class="faq-question" aria-expanded="false">
+        Can I text someone who called and didn't get through?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Replying to someone who just tried to call you is answering their enquiry, which is how most practices treat a missed call text back. Marketing messages later on are different and need consent you can prove under UK GDPR and PECR. If you're unsure, check with whoever handles compliance at your practice.</p>
+      </div>
+    </div>
+
+    <div class="faq-item reveal reveal-d2">
+      <button class="faq-question" aria-expanded="false">
+        How long does a setup like this take?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Missed call text back and an after hours reply can be live in a few days. A full enquiry pipeline with treatment follow-ups and a connection to your practice software takes longer, mostly because of the software connection and message approvals.</p>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer>
+    <div>
+      <span>&#169; 2026 Justine Seguido. All rights reserved.</span>
+      <p style="font-size:0.68rem;color:var(--text-muted);margin-top:0.35rem;">HighLevel Certified Admin &#183; GoHighLevel Developer &#183; Dental, MedSpa &amp; Automotive Specialist</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://www.linkedin.com/in/justine-seguido-1ba3b4132" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="mailto:jbseguido@gmail.com">Email</a>
+    </div>
+  </footer>
+
+  <script>
+    /* Nav scroll effect */
+    var nav = document.getElementById('navbar');
+    window.addEventListener('scroll', function() {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    /* Hamburger menu */
+    var hamburger = document.getElementById('hamburger');
+    var navLinks = document.getElementById('navLinks');
+    hamburger.addEventListener('click', function() {
+      var isOpen = navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+    });
+    var anchors = navLinks.querySelectorAll('a');
+    for (var i = 0; i < anchors.length; i++) {
+      anchors[i].addEventListener('click', function() {
+        navLinks.classList.remove('open');
+        hamburger.classList.remove('active');
+        hamburger.setAttribute('aria-expanded', 'false');
+      });
+    }
+
+    /* Reveal on scroll */
+    var revealEls = document.querySelectorAll('.reveal');
+    var obs = new IntersectionObserver(function(entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) entries[i].target.classList.add('visible');
+      }
+    }, { threshold: 0.08 });
+    for (var i = 0; i < revealEls.length; i++) obs.observe(revealEls[i]);
+
+    /* FAQ Accordion */
+    var faqItems = document.querySelectorAll('.faq-item');
+    for (var i = 0; i < faqItems.length; i++) {
+      (function(item) {
+        var btn = item.querySelector('.faq-question');
+        btn.addEventListener('click', function() {
+          var isOpen = item.classList.contains('open');
+          /* Close all other items */
+          for (var j = 0; j < faqItems.length; j++) {
+            faqItems[j].classList.remove('open');
+            faqItems[j].querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+          }
+          /* Toggle clicked item */
+          if (!isOpen) {
+            item.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+        });
+      })(faqItems[i]);
+    }
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-K22T0XCQ2K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    // Visit any page with ?internal=1 to mark this browser as internal (?internal=0 undoes it)
+        var gaInternal = false;
+        try { var m = location.search.match(/[?&]internal=([01])/); if (m) localStorage.setItem('ga_internal', m[1]); gaInternal = localStorage.getItem('ga_internal') === '1'; } catch (e) {}
+        gtag('config', 'G-K22T0XCQ2K', gaInternal ? { traffic_type: 'internal' } : {});
+  </script>
+
+  <script src="/js/track.js" defer></script>
+</body>
+</html>
