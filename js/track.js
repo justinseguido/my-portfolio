@@ -2,6 +2,7 @@
    Sends two events that are marked as key events in GA4:
    - book_call_click: a click on any link that leads to the booking calendar
    - contact_click: a click on email, LinkedIn, Upwork, Fiverr, the HighLevel directory, WhatsApp or phone
+   Also sends lead_check_click when a link to the #lead-check section is clicked (not a key event yet).
    Completed bookings are tracked separately on booking-confirmed.html (booking_completed). */
 (function () {
   function send(name, params) {
@@ -39,6 +40,12 @@
       link_text: (link.textContent || '').trim().substring(0, 50),
       page_path: location.pathname
     };
+
+    if (/#lead-check$/i.test(href)) {
+      params.button = link.getAttribute('data-track') || 'link';
+      send('lead_check_click', params);
+      return;
+    }
 
     if (isBookingLink(href)) {
       params.button = link.getAttribute('data-track') || link.className || 'link';

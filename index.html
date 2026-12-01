@@ -446,6 +446,19 @@
     .posts b { font-family: var(--serif); font-weight: 400; font-size: 22px; line-height: 1.25; }
     .posts span { font-size: 14px; color: var(--text-mid); }
 
+    /* FREE LEAD CHECK */
+    .lead-check { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px; align-items: start; border-radius: 28px; border: 1px solid var(--line-2); background: var(--bg-2); padding: clamp(28px, 5vw, 56px) clamp(20px, 4vw, 48px); scroll-margin-top: 96px; }
+    .lead-check h2 { font-size: clamp(32px, 3.6vw, 46px); line-height: 1.05; margin-top: 14px; }
+    .lc-sub { color: var(--text-2); font-size: 17px; margin-top: 18px; max-width: 520px; }
+    .lc-list { list-style: none; margin: 26px 0 0; padding: 0; }
+    .lc-list li { display: flex; flex-direction: column; gap: 2px; padding: 14px 0 14px 18px; border-top: 1px solid var(--line-2); position: relative; }
+    .lc-list li:last-child { border-bottom: 1px solid var(--line-2); }
+    .lc-list li::before { content: ""; position: absolute; left: 0; top: 23px; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); }
+    .lc-list b { font-weight: 600; font-size: 15px; }
+    .lc-list span { font-size: 14px; color: var(--text-mid); }
+    .lc-note { font-size: 13px; color: var(--text-mid); margin-top: 20px; max-width: 520px; }
+    .lc-form iframe { display: block; width: 100%; min-height: 860px; border: 0; border-radius: 18px; background: #fff; }
+
     /* CTA */
     .cta { margin-top: clamp(96px, 12vw, 144px); background: var(--accent); color: #0A0A0F; position: relative; overflow: hidden; }
     .cta-grid { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 56px; align-items: end; padding-top: clamp(72px, 9vw, 112px); padding-bottom: clamp(72px, 9vw, 112px); position: relative; }
@@ -483,7 +496,7 @@
 
     /* RESPONSIVE */
     @media (max-width: 1080px) {
-      .hero-grid, .roi, .about, .two-col, .cta-grid, .featured { grid-template-columns: minmax(0, 1fr); }
+      .hero-grid, .roi, .about, .two-col, .cta-grid, .featured, .lead-check { grid-template-columns: minmax(0, 1fr); }
       .hero-grid { gap: 72px; }
       .flow-wrap { max-width: 560px; }
       .sys-steps { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -604,7 +617,7 @@
         <p class="hero-sub">Speed to lead, reminders, Voice AI and follow-up automations for dental practices, med spas and garages, plus white label builds for agencies. Designed, built and tested inside GoHighLevel, then handed to you to own.</p>
         <div class="hero-ctas">
           <a href="#contact" class="btn btn-accent" data-track="hero_cta_primary">Book a free 30-min call</a>
-          <a href="#work" class="link-u" data-track="hero_cta_work">See the live builds &#8595;</a>
+          <a href="#lead-check" class="link-u" data-track="hero_cta_lead_check">Or get a free lead check &#8595;</a>
         </div>
         <div class="stars-line">
           <span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
@@ -911,6 +924,26 @@
           <li><a href="blog/automate-medspa-bookings-ghl.html" class="blog-card-link"><small>MedSpa &middot; 6 min</small><b>How to Automate MedSpa Bookings with GoHighLevel (Step-by-Step)</b><span>Calendars, speed-to-lead, reminders, no-show recovery and reviews.</span></a></li>
         </ul>
         <a href="blog/index.html" class="link-u" style="display:inline-block;margin-top:22px;font-size:14px">All articles &#8594;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE LEAD CHECK -->
+  <section class="wrap section" id="lead-check" aria-labelledby="leadCheckTitle">
+    <div class="lead-check">
+      <div class="reveal">
+        <span class="eyebrow">Free lead check</span>
+        <h2 id="leadCheckTitle">What happens when a new customer <em>contacts you?</em></h2>
+        <p class="lc-sub">Tell me your website. I&rsquo;ll send a real test enquiry, see how fast and how well it&rsquo;s answered, and check what happens after hours. You get a short report in 2 working days. No sales pitch.</p>
+        <ul class="lc-list">
+          <li><b>Reply speed</b><span>How long a new enquiry waits, and what the reply says.</span></li>
+          <li><b>After hours</b><span>What happens to an enquiry at 8pm or on a Sunday.</span></li>
+          <li><b>Missed calls and reviews</b><span>Where enquiries slip away before they turn into bookings.</span></li>
+        </ul>
+        <p class="lc-note">By sending the form, you&rsquo;re happy for me to send one test enquiry to your business and email you the report. Nothing is shared. Prefer to talk? <a href="#contact" class="link-u" data-track="lead_check_book_call">Book a call instead</a>.</p>
+      </div>
+      <div class="lc-form reveal d1">
+        <iframe src="https://api.leadconnectorhq.com/widget/form/jCzSVaSWuXTrmF4Mnhox" id="inline-jCzSVaSWuXTrmF4Mnhox" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Free lead check request" data-layout-iframe-id="inline-jCzSVaSWuXTrmF4Mnhox" data-form-id="jCzSVaSWuXTrmF4Mnhox" title="Free lead check request form" loading="lazy"></iframe>
       </div>
     </div>
   </section>
