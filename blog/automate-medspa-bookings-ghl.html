@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Step-by-step guide to automating MedSpa bookings with GoHighLevel — from lead capture and speed-to-lead SMS to no-show recovery and automated review requests.">
+  <meta name="description" content="A 6-step DIY guide to automating med spa bookings in GoHighLevel: instant replies to new enquiries, reminders, no-show recovery and review requests.">
   <meta name="keywords" content="medspa automation GoHighLevel, medspa booking system, GoHighLevel medspa, medical spa CRM automation, GHL medspa workflows, medspa appointment reminders, no-show recovery medspa">
   <meta name="author" content="Justine Seguido">
   <meta name="robots" content="index, follow">
@@ -11,8 +11,8 @@
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 
   <!-- Open Graph -->
-  <meta property="og:title" content="How to Automate MedSpa Bookings with GoHighLevel (Step-by-Step)">
-  <meta property="og:description" content="A 6-step guide to building a fully automated MedSpa booking and follow-up system inside GoHighLevel — speed-to-lead, reminders, no-show recovery, and reviews.">
+  <meta property="og:title" content="How to Automate Med Spa Bookings in GoHighLevel (6 Steps)">
+  <meta property="og:description" content="A 6-step DIY guide to automating med spa bookings in GoHighLevel: instant replies to new enquiries, reminders, no-show recovery and review requests.">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://www.justineseguido.com/blog/automate-medspa-bookings-ghl.html">
   <meta property="og:locale" content="en_US">
@@ -24,11 +24,11 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="How to Automate MedSpa Bookings with GoHighLevel (Step-by-Step)">
-  <meta name="twitter:description" content="A 6-step guide to building a fully automated MedSpa booking and follow-up system inside GoHighLevel.">
+  <meta name="twitter:title" content="How to Automate Med Spa Bookings in GoHighLevel (6 Steps)">
+  <meta name="twitter:description" content="A 6-step DIY guide to automating med spa bookings in GoHighLevel: instant replies to new enquiries, reminders, no-show recovery and review requests.">
   <meta name="twitter:image" content="https://www.justineseguido.com/images/og-card.png">
 
-  <title>Automate MedSpa Bookings in GoHighLevel | Justine Seguido</title>
+  <title>How to Automate Med Spa Bookings in GoHighLevel (6 Steps) | Justine Seguido</title>
 
   <!-- Structured Data: Article -->
   <script type="application/ld+json">
@@ -47,7 +47,7 @@
       "name": "Justine Seguido"
     },
     "datePublished": "2026-02-21",
-    "dateModified": "2026-02-21",
+    "dateModified": "2026-12-08",
     "url": "https://www.justineseguido.com/blog/automate-medspa-bookings-ghl.html",
     "image": "https://www.justineseguido.com/images/og-card.png",
     "keywords": ["medspa automation GoHighLevel", "medspa booking system", "GoHighLevel medspa", "medical spa CRM automation"],
@@ -577,6 +577,31 @@
 
       footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
     }
+  
+    /* ===== LEAD CHECK CTA (LC-CTA v1) ===== */
+    .lc-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; border: 1px solid rgba(200,75,49,0.35); background: rgba(200,75,49,0.06); border-radius: 18px; padding: 1.25rem 1.5rem; margin: 0 0 2.5rem; }
+    .lc-top p { margin: 0 !important; font-size: 0.95rem; line-height: 1.6; flex: 1 1 320px; }
+    .lc-top p b { color: var(--accent); font-weight: 600; }
+    .lc-top-btns { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .lc-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.3rem; border-radius: 100px; font-weight: 500; font-size: 0.88rem; text-decoration: none !important; transition: transform 0.2s, background 0.2s, color 0.2s, border-color 0.2s; white-space: nowrap; }
+    .lc-btn.solid { background: var(--accent); color: #fff !important; }
+    .lc-btn.ghost { border: 1.5px solid rgba(200,75,49,0.5); color: var(--accent) !important; }
+    .lc-btn:hover { transform: translateY(-2px); opacity: 1; }
+    .lc-sec { background: #101018; color: #F4F1EB; padding: 5rem 1.5rem; margin-top: 4rem; scroll-margin-top: 80px; }
+    .lc-sec-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+    .lc-sec .section-label { color: rgba(244,241,235,0.4); }
+    .lc-sec h2 { font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 400; line-height: 1.1; margin: 0.5rem 0 1rem; }
+    .lc-sec h2 em { font-style: italic; color: var(--accent); }
+    .lc-sec p { font-size: 0.95rem; color: rgba(244,241,235,0.7); line-height: 1.7; margin: 0 0 1rem; }
+    .lc-sec ul { list-style: none; padding: 0; margin: 1.25rem 0 1.75rem; }
+    .lc-sec li { padding: 0.7rem 0 0.7rem 1.1rem; border-top: 1px solid rgba(244,241,235,0.12); position: relative; font-size: 0.9rem; color: rgba(244,241,235,0.75); }
+    .lc-sec li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); }
+    .lc-sec li b { color: #F4F1EB; font-weight: 600; }
+    .lc-sec .lc-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .lc-sec .lc-btn.ghost { color: rgba(244,241,235,0.85) !important; border-color: rgba(244,241,235,0.3); }
+    .lc-sec small { display: block; margin-top: 1rem; font-size: 0.8rem; color: rgba(244,241,235,0.5); line-height: 1.6; }
+    .lc-sec iframe { display: block; width: 100%; min-height: 860px; border: 0; border-radius: 18px; background: #fff; }
+    @media (max-width: 900px) { .lc-sec-inner { grid-template-columns: minmax(0, 1fr); } }
   </style>
   <!-- Apollo website visitor tracking -->
   <script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6ac5e3830b6e0800107c3c8a"})},document.head.appendChild(o)}initApollo();</script>
@@ -619,12 +644,23 @@
 
   <!-- BLOG CONTENT -->
   <article class="blog-content">
+    <!-- LC-CTA v1 -->
+    <div class="lc-top">
+      <p><b>Free lead check.</b> Tell me your website. I&rsquo;ll send a real test enquiry and email you what happens to it, including after hours. Short report in 2 working days.</p>
+      <div class="lc-top-btns">
+        <a href="#lead-check" class="lc-btn solid">Get my free lead check</a>
+        <a href="https://api.leadconnectorhq.com/widget/booking/2S9cZU7fnHCbR7jHdWbt" target="_blank" rel="noopener noreferrer" class="lc-btn ghost">Book a free call</a>
+      </div>
+    </div>
+
 
     <h2>Most MedSpas Don't Have a Lead Problem &#8212; They Have a <em>Follow-Up Problem</em></h2>
 
     <p>Here is the uncomfortable truth about most medical spa businesses: they are already generating enough leads. The Google Ads are running. The Instagram DMs are coming in. The website contact form is getting submissions. But the bookings still are not where they should be.</p>
 
     <p>The gap is not in lead generation. It is in what happens in the 5 minutes, 5 hours, and 5 days <strong>after</strong> someone expresses interest. A lead fills out a form at 9 PM. Nobody responds until the next morning. By then, they have already booked with the clinic down the street that texted them back in 45 seconds.</p>
+
+    <p>This guide shows how to build the fix yourself, step by step. If you would rather have it built and tested for you, see <a href="../services/gohighlevel-medspa.html">GoHighLevel for med spas</a>.</p>
 
     <p>That is the follow-up problem. And it is costing MedSpa owners thousands of dollars every single month in missed appointments, no-shows that never rebook, and past clients who simply forget to come back.</p>
 
@@ -748,19 +784,31 @@
 
     <p>I offer a <strong>free GHL audit</strong> where I review your current setup and show you exactly where leads are slipping through. No pitch. Just a clear report of what is working, what is not, and what to fix first.</p>
 
-    <a href="../index.html#contact" class="inline-cta">Get Your Free GHL Audit <span class="arrow">&#8594;</span></a>
+    <a href="https://api.leadconnectorhq.com/widget/booking/2S9cZU7fnHCbR7jHdWbt" target="_blank" rel="noopener noreferrer" class="inline-cta">Get Your Free GHL Audit <span class="arrow">&#8594;</span></a>
 
   </article>
 
-  <!-- CTA SECTION -->
-  <section class="blog-cta">
-    <div class="blog-cta-inner reveal">
-      <div class="section-label">Work With Me</div>
-      <h2>Let's automate your <em>MedSpa bookings.</em></h2>
-      <p>I build complete GoHighLevel automation systems for MedSpa clinics &#8212; booking calendars, lead capture, speed-to-lead, reminders, no-show recovery, and review collection. All in one system.</p>
-      <div class="blog-cta-buttons">
-        <a href="../index.html#contact" class="cta-btn">Start a Project <span class="arrow">&#8594;</span></a>
-        <a href="../index.html#contact" class="cta-btn-outline">Free GHL Audit <span class="arrow">&#8594;</span></a>
+  <!-- LEAD CHECK + BOOKING (LC-CTA v1) -->
+  <section class="lc-sec" id="lead-check" aria-labelledby="lcTitle">
+    <div class="lc-sec-inner">
+      <div>
+        <div class="section-label">Free lead check</div>
+        <h2 id="lcTitle">What happens when a new customer <em>contacts you?</em></h2>
+        <p>Tell me your website. I&rsquo;ll send a real test enquiry, see how fast and how well it&rsquo;s answered, and check what happens after hours. You get a short report in 2 working days. No sales pitch.</p>
+        <ul>
+          <li><b>Reply speed.</b> How long a new enquiry waits, and what the reply says.</li>
+          <li><b>After hours.</b> What happens to an enquiry at 8pm or on a Sunday.</li>
+          <li><b>Missed calls and reviews.</b> Where enquiries slip away before they turn into bookings.</li>
+        </ul>
+        <p>Rather talk it through? Book a free 30-minute call. I&rsquo;ll look at your setup and show you where leads are slipping, whether or not we work together.</p>
+        <div class="lc-btns">
+          <a href="https://api.leadconnectorhq.com/widget/booking/2S9cZU7fnHCbR7jHdWbt" target="_blank" rel="noopener noreferrer" class="lc-btn solid">Book a free 30-minute call</a>
+          <a href="../index.html#work" class="lc-btn ghost">See the work</a>
+        </div>
+        <small>By sending the form, you&rsquo;re happy for me to send one test enquiry to your business and email you the report. Nothing is shared.</small>
+      </div>
+      <div>
+        <iframe src="https://api.leadconnectorhq.com/widget/form/jCzSVaSWuXTrmF4Mnhox" id="inline-jCzSVaSWuXTrmF4Mnhox" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Free lead check request" data-layout-iframe-id="inline-jCzSVaSWuXTrmF4Mnhox" data-form-id="jCzSVaSWuXTrmF4Mnhox" title="Free lead check request form"></iframe>
       </div>
     </div>
   </section>
@@ -881,5 +929,6 @@
   </script>
 
   <script src="/js/track.js" defer></script>
+  <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
 </body>
 </html>

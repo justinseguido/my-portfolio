@@ -609,6 +609,31 @@
 
       footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
     }
+  
+    /* ===== LEAD CHECK CTA (LC-CTA v1) ===== */
+    .lc-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem 1.5rem; border: 1px solid rgba(200,75,49,0.35); background: rgba(200,75,49,0.06); border-radius: 18px; padding: 1.25rem 1.5rem; margin: 0 0 2.5rem; }
+    .lc-top p { margin: 0 !important; font-size: 0.95rem; line-height: 1.6; flex: 1 1 320px; }
+    .lc-top p b { color: var(--accent); font-weight: 600; }
+    .lc-top-btns { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+    .lc-btn { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.7rem 1.3rem; border-radius: 100px; font-weight: 500; font-size: 0.88rem; text-decoration: none !important; transition: transform 0.2s, background 0.2s, color 0.2s, border-color 0.2s; white-space: nowrap; }
+    .lc-btn.solid { background: var(--accent); color: #fff !important; }
+    .lc-btn.ghost { border: 1.5px solid rgba(200,75,49,0.5); color: var(--accent) !important; }
+    .lc-btn:hover { transform: translateY(-2px); opacity: 1; }
+    .lc-sec { background: #101018; color: #F4F1EB; padding: 5rem 1.5rem; margin-top: 4rem; scroll-margin-top: 80px; }
+    .lc-sec-inner { max-width: 1080px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3rem; align-items: start; }
+    .lc-sec .section-label { color: rgba(244,241,235,0.4); }
+    .lc-sec h2 { font-family: var(--serif); font-size: clamp(1.8rem, 4vw, 2.6rem); font-weight: 400; line-height: 1.1; margin: 0.5rem 0 1rem; }
+    .lc-sec h2 em { font-style: italic; color: var(--accent); }
+    .lc-sec p { font-size: 0.95rem; color: rgba(244,241,235,0.7); line-height: 1.7; margin: 0 0 1rem; }
+    .lc-sec ul { list-style: none; padding: 0; margin: 1.25rem 0 1.75rem; }
+    .lc-sec li { padding: 0.7rem 0 0.7rem 1.1rem; border-top: 1px solid rgba(244,241,235,0.12); position: relative; font-size: 0.9rem; color: rgba(244,241,235,0.75); }
+    .lc-sec li::before { content: ""; position: absolute; left: 0; top: 1.15rem; width: 6px; height: 6px; border-radius: 2px; background: var(--accent); }
+    .lc-sec li b { color: #F4F1EB; font-weight: 600; }
+    .lc-sec .lc-btns { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+    .lc-sec .lc-btn.ghost { color: rgba(244,241,235,0.85) !important; border-color: rgba(244,241,235,0.3); }
+    .lc-sec small { display: block; margin-top: 1rem; font-size: 0.8rem; color: rgba(244,241,235,0.5); line-height: 1.6; }
+    .lc-sec iframe { display: block; width: 100%; min-height: 860px; border: 0; border-radius: 18px; background: #fff; }
+    @media (max-width: 900px) { .lc-sec-inner { grid-template-columns: minmax(0, 1fr); } }
   </style>
   <!-- Apollo website visitor tracking -->
   <script>function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,o.onload=function(){window.trackingFunctions.onLoad({appId:"6ac5e3830b6e0800107c3c8a"})},document.head.appendChild(o)}initApollo();</script>
@@ -651,6 +676,15 @@
 
   <!-- SERVICE CONTENT -->
   <article class="blog-content">
+    <!-- LC-CTA v1 -->
+    <div class="lc-top">
+      <p><b>Free lead check.</b> Tell me your website. I&rsquo;ll send a real test enquiry and email you what happens to it, including after hours. Short report in 2 working days.</p>
+      <div class="lc-top-btns">
+        <a href="#lead-check" class="lc-btn solid">Get my free lead check</a>
+        <a href="https://api.leadconnectorhq.com/widget/booking/2S9cZU7fnHCbR7jHdWbt" target="_blank" rel="noopener noreferrer" class="lc-btn ghost">Book a free call</a>
+      </div>
+    </div>
+
 
     <p><strong>Short answer:</strong> I build MOT and service reminder systems in GoHighLevel for independent garages and MOT centres. Every customer gets a text 30, 14 and 7 days before their MOT is due, with a link to book, using the customer and vehicle data you already have. Nobody at the garage has to remember to send anything.</p>
 
@@ -712,19 +746,31 @@
 
     <p>Builds are priced once, with no retainer required. How much depends on how many sites you run and how your data arrives, so I give you a fixed price after a 30 minute call. See the <a href="../index.html#pricing">current packages</a>, or book a free audit call.</p>
 
-    <a href="../index.html#contact" class="inline-cta">Book a Free Call <span class="arrow">&#8594;</span></a>
+    <a href="https://api.leadconnectorhq.com/widget/booking/2S9cZU7fnHCbR7jHdWbt" target="_blank" rel="noopener noreferrer" class="inline-cta">Book a Free Call <span class="arrow">&#8594;</span></a>
 
   </article>
 
-  <!-- CTA SECTION -->
-  <section class="blog-cta">
-    <div class="blog-cta-inner reveal">
-      <div class="section-label">Work With Me</div>
-      <h2>Bring customers back <em>before their MOT is due.</em></h2>
-      <p>Send me a sample of your customer export and tell me how many sites you run. I&rsquo;ll reply with a plan and a fixed price.</p>
-      <div class="blog-cta-buttons">
-        <a href="../index.html#contact" class="cta-btn">Start a Project <span class="arrow">&#8594;</span></a>
-        <a href="../index.html#work" class="cta-btn-outline">See All Work <span class="arrow">&#8594;</span></a>
+  <!-- LEAD CHECK + BOOKING (LC-CTA v1) -->
+  <section class="lc-sec" id="lead-check" aria-labelledby="lcTitle">
+    <div class="lc-sec-inner">
+      <div>
+        <div class="section-label">Free lead check</div>
+        <h2 id="lcTitle">What happens when a new customer <em>contacts you?</em></h2>
+        <p>Tell me your website. I&rsquo;ll send a real test enquiry, see how fast and how well it&rsquo;s answered, and check what happens after hours. You get a short report in 2 working days. No sales pitch.</p>
+        <ul>
+          <li><b>Reply speed.</b> How long a new enquiry waits, and what the reply says.</li>
+          <li><b>After hours.</b> What happens to an enquiry at 8pm or on a Sunday.</li>
+          <li><b>Missed calls and reviews.</b> Where enquiries slip away before they turn into bookings.</li>
+        </ul>
+        <p>Rather talk it through? Book a free 30-minute call. I&rsquo;ll look at your setup and show you where leads are slipping, whether or not we work together.</p>
+        <div class="lc-btns">
+          <a href="https://api.leadconnectorhq.com/widget/booking/2S9cZU7fnHCbR7jHdWbt" target="_blank" rel="noopener noreferrer" class="lc-btn solid">Book a free 30-minute call</a>
+          <a href="../index.html#work" class="lc-btn ghost">See the work</a>
+        </div>
+        <small>By sending the form, you&rsquo;re happy for me to send one test enquiry to your business and email you the report. Nothing is shared.</small>
+      </div>
+      <div>
+        <iframe src="https://api.leadconnectorhq.com/widget/form/jCzSVaSWuXTrmF4Mnhox" id="inline-jCzSVaSWuXTrmF4Mnhox" data-layout="{'id':'INLINE'}" data-trigger-type="alwaysShow" data-trigger-value="" data-activation-type="alwaysActivated" data-activation-value="" data-deactivation-type="neverDeactivate" data-deactivation-value="" data-form-name="Free lead check request" data-layout-iframe-id="inline-jCzSVaSWuXTrmF4Mnhox" data-form-id="jCzSVaSWuXTrmF4Mnhox" title="Free lead check request form"></iframe>
       </div>
     </div>
   </section>
@@ -865,5 +911,6 @@
   </script>
 
   <script src="/js/track.js" defer></script>
+  <script src="https://link.msgsndr.com/js/form_embed.js" defer></script>
 </body>
 </html>

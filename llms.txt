@@ -11,7 +11,7 @@
 - Review requests and customer reactivation
 - WhatsApp automation with Meta approved templates
 - Integrations through Make.com, Zapier and APIs (Dentally, Shopify, Klaviyo, Xero, Ascora, OwnerRez)
-- CRM migrations to GoHighLevel, and snapshots
+- CRM migrations to GoHighLevel, and reusable snapshots on request
 - White label builds delivered under the agency's own brand
 
 ## Pricing (one-time, no retainer required)
@@ -33,6 +33,7 @@
 
 ## Service pages
 
+- [Hire a certified GoHighLevel developer: fixed prices, process and proof](https://www.justineseguido.com/services/hire-gohighlevel-developer.html)
 - [GoHighLevel for dental practices](https://www.justineseguido.com/services/gohighlevel-dental-clinics.html)
 - [GoHighLevel for med spas and aesthetics clinics](https://www.justineseguido.com/services/gohighlevel-medspa.html)
 - [MOT and service reminders for UK garages](https://www.justineseguido.com/services/gohighlevel-garages-mot-reminders.html)
